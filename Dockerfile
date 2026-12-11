@@ -56,7 +56,7 @@ RUN dkp-pacman -S switch-tools hactool --noconfirm && dkp-pacman -Syu --noconfir
 #     rm -rf /tmp/switch-tools
 
 # Install libnx from Git (optional)
-ENV LIBNX_REV=b156b4774fb2df7b93402169509266da7547fc4c
+ENV LIBNX_REV=846b36ed45ee65afaafc683edc77cb115b58c689
 RUN cd /tmp && \
     mkdir -p /tmp/libnx && \
     cd /tmp/libnx && \
